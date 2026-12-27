@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-escuro.png">
-    <img src="./banner-claro.png" alt="CIS-PE: Centro de Inteligência em Saúde de Pernambuco" width="100%">
-  </picture>
+  <img src="./banner-claro.png" alt="CIS-PE: Centro de Inteligência em Saúde de Pernambuco" width="100%">
 </p>
 
 <p align="center">
