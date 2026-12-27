@@ -11,7 +11,6 @@
 
 <a href="https://cispe.saude.pe.gov.br"><img src="https://img.shields.io/badge/site-cispe.saude.pe.gov.br-3155a4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site do CIS-PE"></a>
 <a href="mailto:ses.cispe@gmail.com"><img src="https://img.shields.io/badge/contato-ses.cispe%40gmail.com-07af50?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail do CIS-PE"></a>
-<img src="https://img.shields.io/badge/OPAS%2FOMS-106%C2%BA%20Termo%20de%20Coopera%C3%A7%C3%A3o%20T%C3%A9cnica-ffb511?style=for-the-badge" alt="Cooperação técnica OPAS/OMS">
 <img src="https://img.shields.io/badge/Portaria%20SES%2FPE-n%C2%BA%20315%2F2026-c84746?style=for-the-badge" alt="Portaria SES/PE nº 315/2026">
 
 <br><br>
@@ -83,35 +82,6 @@ Uma plataforma única, em arquitetura de camadas **Bronze → Prata → Ouro**: 
 
 <sub>🟢 em produção · 🟡 em homologação · 🔵 em requalificação · ⚪ em concepção</sub>
 
-### Alguns painéis em produção
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/paineis/arboviroses.jpg" alt="Painel de Monitoramento das Arboviroses do CIS-PE">
-<br><b>Arboviroses</b>
-<br><sub>Dengue, chikungunya e zika: incidência por município e diagrama de controle.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="assets/paineis/doencas-diarreicas.jpg" alt="Painel de Monitoramento das Doenças Diarreicas Agudas do CIS-PE">
-<br><b>Doenças Diarreicas Agudas</b>
-<br><sub>Situação de cada município no corredor endêmico, semana a semana.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/paineis/ondas-de-calor.jpg" alt="Painel de Ondas de Calor do CIS-PE">
-<br><b>Ondas de Calor</b>
-<br><sub>Previsão de excesso de calor (EHF) para os 185 municípios, com níveis de alerta.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="assets/paineis/equidados-pe.jpg" alt="Painel Equidados-PE do CIS-PE">
-<br><b>Equidados-PE</b>
-<br><sub>Iniquidades em saúde de populações vulnerabilizadas, por raça/cor e outros recortes.</sub>
-</td>
-</tr>
-</table>
-
 ## 🛠️ Como trabalhamos
 
 Todo projeto percorre **seis etapas**, com ficha técnica e checklist de governança em cada passagem.
@@ -163,7 +133,6 @@ Todo projeto percorre **seis etapas**, com ficha técnica e checklist de governa
 
 | Parceiro | Como colaboramos |
 |:--|:--|
-| 🌎 **OPAS/OMS** | 106º Termo de Cooperação Técnica, que sustenta a estrutura e as consultorias do CIS-PE |
 | 🖥️ **ATI-PE** | Publicação dos painéis no Power BI do Estado e integração com o videowall |
 | 🎓 **UnB · Programa Cenários** | Transferência de tecnologia para análise territorial de hanseníase e tuberculose |
 | 🧠 **UPE** | Parceria em articulação para soluções de inteligência artificial com a pós-graduação |
